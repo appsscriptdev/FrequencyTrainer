@@ -1,0 +1,84 @@
+{
+  "identifier" : "E4C9A101",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "TIP001",
+      "localizations" : [
+        {
+          "description" : "Buy the developer a studio coffee.",
+          "displayName" : "Studio Coffee Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.soundengineer.FrequencyTrainer.tip.coffee",
+      "referenceName" : "Studio Coffee Tip",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "TIP002",
+      "localizations" : [
+        {
+          "description" : "Support Frequency Trainer development.",
+          "displayName" : "XLR Cable Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.soundengineer.FrequencyTrainer.tip.studio",
+      "referenceName" : "XLR Cable Tip",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "TIP003",
+      "localizations" : [
+        {
+          "description" : "Mastering-grade support for Frequency Trainer.",
+          "displayName" : "Golden Ears Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.soundengineer.FrequencyTrainer.tip.mastering",
+      "referenceName" : "Golden Ears Tip",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "FrequencyTrainer",
+    "_developerTeamID" : "W7CG6R75F8",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

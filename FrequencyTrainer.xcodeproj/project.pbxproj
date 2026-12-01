@@ -1,0 +1,569 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000012B00000100000001 /* FrequencyTrainerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000012B00000100000001 /* FrequencyTrainerApp.swift */; };
+		A10000022B00000100000001 /* TrainingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000022B00000100000001 /* TrainingModels.swift */; };
+		A10000032B00000100000001 /* AudioEngineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000032B00000100000001 /* AudioEngineManager.swift */; };
+		A10000042B00000100000001 /* TrainerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000042B00000100000001 /* TrainerViewModel.swift */; };
+		A10000052B00000100000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000052B00000100000001 /* ContentView.swift */; };
+		A10000062B00000100000001 /* SpectrumInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000062B00000100000001 /* SpectrumInputView.swift */; };
+		A10000072B00000100000001 /* ControlDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000072B00000100000001 /* ControlDeckView.swift */; };
+		A10000082B00000100000001 /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000082B00000100000001 /* SessionSummaryView.swift */; };
+		A10000092B00000100000001 /* HistoryAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000092B00000100000001 /* HistoryAndSettingsView.swift */; };
+		A100000A2B00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A200000A2B00000100000001 /* Assets.xcassets */; };
+		A100000B2B00000100000001 /* FrequencyTrainerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000B2B00000100000001 /* FrequencyTrainerTests.swift */; };
+		A100000C2B00000100000001 /* AudioOutputDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000E2B00000100000001 /* AudioOutputDetector.swift */; };
+		A100000D2B00000100000001 /* GameTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000F2B00000100000001 /* GameTheme.swift */; };
+		A100000E2B00000100000001 /* IntroScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000102B00000100000001 /* IntroScreenView.swift */; };
+		A100000F2B00000100000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000112B00000100000001 /* PrivacyInfo.xcprivacy */; };
+		A10000102B00000100000001 /* TipJarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000132B00000100000001 /* TipJarManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A30000012B00000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A90000012B00000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A60000012B00000100000001;
+			remoteInfo = FrequencyTrainer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000012B00000100000001 /* FrequencyTrainerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequencyTrainerApp.swift; sourceTree = "<group>"; };
+		A20000022B00000100000001 /* TrainingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingModels.swift; sourceTree = "<group>"; };
+		A20000032B00000100000001 /* AudioEngineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngineManager.swift; sourceTree = "<group>"; };
+		A20000042B00000100000001 /* TrainerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerViewModel.swift; sourceTree = "<group>"; };
+		A20000052B00000100000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000062B00000100000001 /* SpectrumInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectrumInputView.swift; sourceTree = "<group>"; };
+		A20000072B00000100000001 /* ControlDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlDeckView.swift; sourceTree = "<group>"; };
+		A20000082B00000100000001 /* SessionSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSummaryView.swift; sourceTree = "<group>"; };
+		A20000092B00000100000001 /* HistoryAndSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryAndSettingsView.swift; sourceTree = "<group>"; };
+		A200000A2B00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A200000B2B00000100000001 /* FrequencyTrainerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequencyTrainerTests.swift; sourceTree = "<group>"; };
+		A200000C2B00000100000001 /* FrequencyTrainer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FrequencyTrainer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A200000D2B00000100000001 /* FrequencyTrainerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FrequencyTrainerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A200000E2B00000100000001 /* AudioOutputDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioOutputDetector.swift; sourceTree = "<group>"; };
+		A200000F2B00000100000001 /* GameTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameTheme.swift; sourceTree = "<group>"; };
+		A20000102B00000100000001 /* IntroScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroScreenView.swift; sourceTree = "<group>"; };
+		A20000112B00000100000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A20000122B00000100000001 /* FrequencyTrainer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FrequencyTrainer.entitlements; sourceTree = "<group>"; };
+		A20000132B00000100000001 /* TipJarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipJarManager.swift; sourceTree = "<group>"; };
+		A20000142B00000100000001 /* TipJarProducts.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = TipJarProducts.storekit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000012B00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A40000022B00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000012B00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000022B00000100000001 /* FrequencyTrainer */,
+				A50000072B00000100000001 /* FrequencyTrainerTests */,
+				A50000082B00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000022B00000100000001 /* FrequencyTrainer */ = {
+			isa = PBXGroup;
+			children = (
+				A20000012B00000100000001 /* FrequencyTrainerApp.swift */,
+				A50000032B00000100000001 /* Models */,
+				A50000042B00000100000001 /* Audio */,
+				A50000052B00000100000001 /* ViewModels */,
+				A50000062B00000100000001 /* Views */,
+				A200000A2B00000100000001 /* Assets.xcassets */,
+				A20000112B00000100000001 /* PrivacyInfo.xcprivacy */,
+				A20000122B00000100000001 /* FrequencyTrainer.entitlements */,
+				A20000142B00000100000001 /* TipJarProducts.storekit */,
+			);
+			path = FrequencyTrainer;
+			sourceTree = "<group>";
+		};
+		A50000032B00000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000022B00000100000001 /* TrainingModels.swift */,
+				A20000132B00000100000001 /* TipJarManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A50000042B00000100000001 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A20000032B00000100000001 /* AudioEngineManager.swift */,
+				A200000E2B00000100000001 /* AudioOutputDetector.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		A50000052B00000100000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A20000042B00000100000001 /* TrainerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A50000062B00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A200000F2B00000100000001 /* GameTheme.swift */,
+				A20000102B00000100000001 /* IntroScreenView.swift */,
+				A20000052B00000100000001 /* ContentView.swift */,
+				A20000062B00000100000001 /* SpectrumInputView.swift */,
+				A20000072B00000100000001 /* ControlDeckView.swift */,
+				A20000082B00000100000001 /* SessionSummaryView.swift */,
+				A20000092B00000100000001 /* HistoryAndSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A50000072B00000100000001 /* FrequencyTrainerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A200000B2B00000100000001 /* FrequencyTrainerTests.swift */,
+			);
+			path = FrequencyTrainerTests;
+			sourceTree = "<group>";
+		};
+		A50000082B00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A200000C2B00000100000001 /* FrequencyTrainer.app */,
+				A200000D2B00000100000001 /* FrequencyTrainerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000012B00000100000001 /* FrequencyTrainer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000022B00000100000001 /* Build configuration list for PBXNativeTarget "FrequencyTrainer" */;
+			buildPhases = (
+				A70000012B00000100000001 /* Sources */,
+				A40000012B00000100000001 /* Frameworks */,
+				A70000022B00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FrequencyTrainer;
+			productName = FrequencyTrainer;
+			productReference = A200000C2B00000100000001 /* FrequencyTrainer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A60000022B00000100000001 /* FrequencyTrainerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000032B00000100000001 /* Build configuration list for PBXNativeTarget "FrequencyTrainerTests" */;
+			buildPhases = (
+				A70000032B00000100000001 /* Sources */,
+				A40000022B00000100000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A60000032B00000100000001 /* PBXTargetDependency */,
+			);
+			name = FrequencyTrainerTests;
+			productName = FrequencyTrainerTests;
+			productReference = A200000D2B00000100000001 /* FrequencyTrainerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000012B00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A60000012B00000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A60000022B00000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A60000012B00000100000001;
+					};
+				};
+			};
+			buildConfigurationList = A80000012B00000100000001 /* Build configuration list for PBXProject "FrequencyTrainer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000012B00000100000001;
+			productRefGroup = A50000082B00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000012B00000100000001 /* FrequencyTrainer */,
+				A60000022B00000100000001 /* FrequencyTrainerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000022B00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000A2B00000100000001 /* Assets.xcassets in Resources */,
+				A100000F2B00000100000001 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A70000012B00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012B00000100000001 /* FrequencyTrainerApp.swift in Sources */,
+				A10000022B00000100000001 /* TrainingModels.swift in Sources */,
+				A10000032B00000100000001 /* AudioEngineManager.swift in Sources */,
+				A10000042B00000100000001 /* TrainerViewModel.swift in Sources */,
+				A10000052B00000100000001 /* ContentView.swift in Sources */,
+				A10000062B00000100000001 /* SpectrumInputView.swift in Sources */,
+				A10000072B00000100000001 /* ControlDeckView.swift in Sources */,
+				A10000082B00000100000001 /* SessionSummaryView.swift in Sources */,
+				A10000092B00000100000001 /* HistoryAndSettingsView.swift in Sources */,
+				A100000C2B00000100000001 /* AudioOutputDetector.swift in Sources */,
+				A100000D2B00000100000001 /* GameTheme.swift in Sources */,
+				A100000E2B00000100000001 /* IntroScreenView.swift in Sources */,
+				A10000102B00000100000001 /* TipJarManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A70000032B00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000B2B00000100000001 /* FrequencyTrainerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A60000032B00000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A60000012B00000100000001 /* FrequencyTrainer */;
+			targetProxy = A30000012B00000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A80000042B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A80000052B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "APP_STORE_BUILD $(inherited)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A80000062B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = FrequencyTrainer/FrequencyTrainer.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W7CG6R75F8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Frequency Trainer";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Tyler Scott. All rights reserved.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundengineer.FrequencyTrainer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A80000072B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = FrequencyTrainer/FrequencyTrainer.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W7CG6R75F8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Frequency Trainer";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Tyler Scott. All rights reserved.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundengineer.FrequencyTrainer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A80000082B00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W7CG6R75F8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundengineer.FrequencyTrainerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FrequencyTrainer.app/Contents/MacOS/FrequencyTrainer";
+				"TEST_HOST[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/FrequencyTrainer.app/FrequencyTrainer";
+			};
+			name = Debug;
+		};
+		A80000092B00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W7CG6R75F8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundengineer.FrequencyTrainerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FrequencyTrainer.app/Contents/MacOS/FrequencyTrainer";
+				"TEST_HOST[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/FrequencyTrainer.app/FrequencyTrainer";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000012B00000100000001 /* Build configuration list for PBXProject "FrequencyTrainer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000042B00000100000001 /* Debug */,
+				A80000052B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000022B00000100000001 /* Build configuration list for PBXNativeTarget "FrequencyTrainer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000062B00000100000001 /* Debug */,
+				A80000072B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000032B00000100000001 /* Build configuration list for PBXNativeTarget "FrequencyTrainerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000082B00000100000001 /* Debug */,
+				A80000092B00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000012B00000100000001 /* Project object */;
+}
